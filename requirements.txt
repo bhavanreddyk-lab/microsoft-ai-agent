@@ -1,0 +1,13 @@
+langchain
+langgraph
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-core
+fastapi
+uvicorn
+sentence-transformers
+qdrant-client
+pypdf
+pydantic
+python-dotenv
